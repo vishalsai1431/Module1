@@ -16,7 +16,8 @@ To write a Python program to check whether the given number is **even** or **odd
 if a%2==0:
     print("EVEN")
 else:
-    print("ODD")~~~
+    print("ODD")
+~~~
 
 ## Output
 <img width="97" height="86" alt="Screenshot 2026-12-20 190210" src="https://github.com/user-attachments/assets/ad91c56c-933e-422c-8cc4-44f3c4a76ac1" />
